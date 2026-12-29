@@ -1,5 +1,5 @@
 FROM node:22-alpine
-COPY nexus-1.7*.zip /tmp/nexus.zip
+COPY nexus-1.8*.zip /tmp/nexus.zip
 RUN unzip /tmp/nexus.zip -d /tmp && cp -r /tmp/nexus /app
 WORKDIR /app
 RUN npm ci && npm run build
